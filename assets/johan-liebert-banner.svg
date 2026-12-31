@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title description">
+  <title id="title">Johan Liebert</title>
+  <desc id="description">A dark, minimal banner with violet orbital geometry and the words Developer, AI Enthusiast, Builder.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08080c"/>
+      <stop offset="0.56" stop-color="#100d18"/>
+      <stop offset="1" stop-color="#1c1230"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="50%" r="55%">
+      <stop offset="0" stop-color="#7148a8" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#7148a8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a982e8"/>
+      <stop offset="1" stop-color="#a982e8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#d7c6f4" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="360" rx="18" fill="url(#background)"/>
+  <rect width="1280" height="360" rx="18" fill="url(#glow)"/>
+  <rect width="1280" height="360" rx="18" fill="url(#grid)"/>
+
+  <g fill="none" stroke="#bd9aef">
+    <circle cx="1020" cy="180" r="119" stroke-opacity=".38"/>
+    <circle cx="1020" cy="180" r="91" stroke-opacity=".16"/>
+    <ellipse cx="1020" cy="180" rx="158" ry="58" transform="rotate(-32 1020 180)" stroke-opacity=".25"/>
+    <path d="M871 180h298M1020 31v298" stroke-opacity=".12"/>
+  </g>
+  <circle cx="1020" cy="180" r="5" fill="#d9c2ff"/>
+  <circle cx="896" cy="104" r="3" fill="#bd9aef"/>
+  <circle cx="1139" cy="228" r="3" fill="#bd9aef"/>
+
+  <g transform="translate(92 90)">
+    <text x="0" y="16" fill="#b99ae9" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" letter-spacing="4">PERSONAL PORTFOLIO</text>
+    <text x="-3" y="112" fill="#f4f0fa" font-family="Georgia, 'Times New Roman', serif" font-size="66" letter-spacing="1">JOHAN LIEBERT</text>
+    <rect x="0" y="143" width="330" height="1" fill="url(#rule)"/>
+    <text x="0" y="181" fill="#c5bfce" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="2">DEVELOPER  ·  AI ENTHUSIAST  ·  BUILDER</text>
+  </g>
+</svg>
